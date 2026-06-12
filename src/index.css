@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  
+  --color-natural-bg: #F4F1EA;
+  --color-natural-dark: #2D332F;
+  --color-natural-accent: #5A5A40;
+  --color-natural-accent-hover: #4A4A35;
+  --color-natural-muted: #8B8678;
+  --color-natural-border: #E8E4D9;
+  --color-natural-cream: #F8F7F2;
+  --color-natural-olive: #6B8E23;
+  --color-natural-terracotta: #C4844F;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #F4F1EA;
+  color: #2D332F;
+}
+
+/* Custom styling patterns from Natural Tones design */
+.map-grid {
+  background-image: radial-gradient(#D6D1C4 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.organic-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  border: 1px solid rgba(214, 209, 196, 0.5);
+}
+
+.organic-card-dark {
+  background: #2D332F;
+  border-radius: 24px;
+  border: 1px solid rgba(45, 51, 47, 0.8);
+}

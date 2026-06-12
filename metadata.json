@@ -1,0 +1,6 @@
+{
+  "name": "ParkPilot",
+  "description": "Find and reserve available parking spaces in Ghatkopar, Mumbai, including residential, commercial, and vacant spots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
